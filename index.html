@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Nativity Window</title>
+<meta name="claude:search" content="A full-screen stained glass window of the Nativity with slowly moving light. Touching parts of the picture opens King James Version scriptures about symbols of Christ. An interactive picture for an iPad, like a cathedral window.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="A stained glass Nativity with symbols of Christ woven through it.">
+<meta name="theme-color" content="#07060d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Nativity">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="A stained glass window of the Nativity">
+  <img id="still" hidden alt="Stained glass Nativity: Mary, Joseph and the Christ Child in the stable, with shepherds, wise men, angels and the star" draggable="false">
+  <canvas id="glass" aria-hidden="true"></canvas>
+</main>
+<div id="veil" hidden></div>
+<section id="leaf" role="dialog" aria-modal="true" aria-labelledby="name" hidden>
+  <div class="frame">
+    <header>
+      <div class="roundel"><canvas id="medal" width="360" height="360"></canvas></div>
+      <h1 id="name" tabindex="-1"></h1>
+      <p id="under"></p>
+      <div class="rule" aria-hidden="true"><i></i></div>
+    </header>
+    <div id="words" tabindex="0"></div>
+    <button id="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+</section>
+<script src="scripture.js"></script>
+<script src="hits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
