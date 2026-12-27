@@ -1,5 +1,5 @@
 /* Keeps the whole window on the iPad so it opens without a connection. */
-const NAME = 'nativity-window-b4c1429c19';
+const NAME = 'nativity-window-1651d97c1f';
 const FILES = [
   './',
   'app.js',
